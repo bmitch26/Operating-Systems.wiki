@@ -1,0 +1,1 @@
+For simplicity and understandability, all sources have included directly under the term in which they have been defined. A majority of my (Brett) sources come from GeeksforGeeks.
