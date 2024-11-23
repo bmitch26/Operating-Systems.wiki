@@ -5,6 +5,8 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Contributing](Contributing)
+- [Section 5: Deadlock](Section 5: Deadlock)
+- [Section 6: Memory Management](Section 6: Memory Management)
 
 ## Reference
 
