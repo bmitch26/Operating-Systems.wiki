@@ -9,7 +9,6 @@
 ## Tutorials
 
 - [Beginner's Guide](Beginners-Guide)
-- [Advanced Features](Advanced-Features)
 
 ## Reference
 
