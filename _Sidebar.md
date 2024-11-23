@@ -1,16 +1,17 @@
-# Navigation
+# Wiki Navigation
 
-## Getting Started
+## Overview
 
-- [Introduction](Home)
-- [Installation](Installation)
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Contributing](Contributing)
 
-## Features
+## Tutorials
 
-- [Feature A](Feature-A)
-- [Feature B](Feature-B)
+- [Beginner's Guide](Beginners-Guide)
+- [Advanced Features](Advanced-Features)
 
-## Advanced
+## Reference
 
 - [API Documentation](API-Documentation)
-- [Troubleshooting](Troubleshooting)
+- [Changelog](Changelog)
