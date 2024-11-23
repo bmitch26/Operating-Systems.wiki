@@ -6,10 +6,6 @@
 - [Getting Started](Getting-Started)
 - [Contributing](Contributing)
 
-## Tutorials
-
-- [Beginner's Guide](Beginners-Guide)
-
 ## Reference
 
 - [Term Sources](Term-Sources)
