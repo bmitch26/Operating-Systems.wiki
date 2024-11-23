@@ -13,5 +13,5 @@
 
 ## Reference
 
-- [API Documentation](API-Documentation)
+- [Term Sources](Term-Sources)
 - [Changelog](Changelog)
