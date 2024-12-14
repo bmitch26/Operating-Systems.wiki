@@ -1,2 +1,0 @@
-The following wiki contains the foundational operating systems terms, definitions, visuals, and sources required for the Terms Project (T01).
-Click on any of the section tabs in the sidebar to get started.
